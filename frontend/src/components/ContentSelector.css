@@ -1,0 +1,100 @@
+/* Content Selector Styles */
+
+.content-selector {
+    margin-bottom: var(--spacing-xl);
+}
+
+.selector-title {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-dark);
+    text-align: center;
+}
+
+.selector-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.selector-btn {
+    background: var(--bg-card);
+    border: 2px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.selector-btn:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.selector-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+    box-shadow: var(--shadow-lg);
+}
+
+.selector-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: var(--spacing-xs);
+}
+
+.selector-info {
+    width: 100%;
+}
+
+.selector-info h4 {
+    font-size: 1.125rem;
+    margin-bottom: var(--spacing-xs);
+    color: inherit;
+}
+
+.selector-btn.active .selector-info h4 {
+    color: white;
+}
+
+.selector-desc {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-xs);
+}
+
+.selector-btn.active .selector-desc {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.selector-time {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.selector-btn.active .selector-time {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .selector-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .selector-icon {
+        font-size: 2rem;
+    }
+}

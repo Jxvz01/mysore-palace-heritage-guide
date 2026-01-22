@@ -1,0 +1,201 @@
+.analytics-page {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+/* Live Indicator */
+.live-indicator {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status-dot.live {
+    background: #27ae60;
+    animation: pulse 2s infinite;
+}
+
+.status-dot.paused {
+    background: #95a5a6;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: scale(1.2);
+    }
+}
+
+.status-text {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.last-update {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin-left: var(--spacing-xs);
+    padding-left: var(--spacing-xs);
+    border-left: 1px solid var(--border-color);
+}
+
+.update-times {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-left: var(--spacing-xs);
+    padding-left: var(--spacing-xs);
+    border-left: 1px solid var(--border-color);
+}
+
+.update-label {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+/* Update Badges */
+.update-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: rgba(52, 152, 219, 0.1);
+    color: var(--primary);
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+.chart-badge {
+    background: rgba(142, 68, 173, 0.1);
+    color: #8e44ad;
+}
+
+.chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+/* Stat Cards */
+.stat-card {
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin: 0;
+    font-weight: 700;
+    transition: all 0.5s ease;
+}
+
+.stat-number.stat-secondary {
+    color: var(--secondary);
+}
+
+.stat-number.stat-accent {
+    color: var(--accent);
+}
+
+/* Chart Cards */
+.chart-card {
+    transition: all 0.3s ease;
+}
+
+.chart-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Animations */
+.table-row {
+    transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* Smooth transitions for data updates */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.3s ease;
+}
+
+/* Loading state */
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: var(--spacing-md);
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid var(--border-color);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .live-indicator {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-xxs);
+    }
+
+    .last-update {
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+}

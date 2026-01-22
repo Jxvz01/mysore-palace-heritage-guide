@@ -1,0 +1,7 @@
+// ESP32 Crowd Monitoring - Updated Configuration
+// File: sketch_dec28a.ino
+// Update line 12 with this:
+
+const char *SERVER_URL = "https://nonreprehensibly-uninterspersed-colette.ngrok-free.dev/api/crowd/data";
+
+// That's it! Upload this to your ESP32 and it will send data globally!

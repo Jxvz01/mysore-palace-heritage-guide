@@ -1,0 +1,106 @@
+/* Places Browser Page Styles */
+
+.places-page {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.places-header {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    color: white;
+    padding: var(--spacing-xl) 0;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.places-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.places-header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.125rem;
+}
+
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.place-card {
+    overflow: hidden;
+    padding: 0;
+    transition: all var(--transition-base);
+    cursor: pointer;
+}
+
+.place-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.place-card-image-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background: var(--bg-secondary);
+}
+
+.place-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.place-card:hover .place-card-image {
+    transform: scale(1.1);
+}
+
+.place-card-content {
+    padding: var(--spacing-xl);
+}
+
+.place-card-content h2 {
+    font-size: 1.75rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--primary-dark);
+}
+
+.place-card-description {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-lg);
+}
+
+.place-card-footer {
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--border);
+}
+
+.explore-link {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 1.125rem;
+    transition: all var(--transition-fast);
+    display: inline-block;
+}
+
+.place-card:hover .explore-link {
+    transform: translateX(5px);
+    color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .places-header h1 {
+        font-size: 2rem;
+    }
+}

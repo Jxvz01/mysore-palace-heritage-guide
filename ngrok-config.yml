@@ -1,0 +1,13 @@
+# ngrok Configuration for Multiple Tunnels
+# Save this as: C:\Users\Shubha\AppData\Local\ngrok\ngrok.yml
+
+version: 2
+authtoken: 38A31PewbL92KFQIB4oNjyPax70_6jJLKfCgaVkrMmLg7S1Vv
+
+tunnels:
+  backend:
+    proto: http
+    addr: 5000
+  frontend:
+    proto: http
+    addr: 3000

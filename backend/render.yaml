@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: mysore-palace-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://admin:admin123@cluster0.eednoyc.mongodb.net/mysore-palace?retryWrites=true&w=majority&appName=Cluster0
+      - key: JWT_SECRET
+        value: mysore-palace-secret-key-2026
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000

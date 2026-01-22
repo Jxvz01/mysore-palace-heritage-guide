@@ -1,0 +1,122 @@
+/* QR Generator Page Styles */
+
+.qr-generator {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.qr-header {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    color: white;
+    padding: var(--spacing-xl) 0;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.qr-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.qr-header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.125rem;
+}
+
+.url-config {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.url-config h3 {
+    margin-bottom: var(--spacing-md);
+}
+
+.url-config input {
+    margin-top: var(--spacing-md);
+}
+
+.qr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.qr-card {
+    text-align: center;
+}
+
+.qr-card h3 {
+    margin-bottom: var(--spacing-lg);
+    color: var(--primary-dark);
+}
+
+.qr-image-container {
+    background: white;
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+    border: 2px solid var(--border);
+}
+
+.qr-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.qr-url {
+    background: var(--bg-secondary);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+    word-break: break-all;
+}
+
+.qr-url code {
+    display: block;
+    margin-top: var(--spacing-xs);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    background: white;
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-sm);
+}
+
+.qr-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.instructions ol {
+    padding-left: var(--spacing-xl);
+    line-height: 1.8;
+}
+
+.instructions li {
+    margin-bottom: var(--spacing-md);
+    color: var(--text-secondary);
+}
+
+.instructions strong {
+    color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+    .qr-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .qr-actions {
+        flex-direction: column;
+    }
+
+    .qr-actions .btn {
+        width: 100%;
+    }
+}
